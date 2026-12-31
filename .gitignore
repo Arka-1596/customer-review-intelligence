@@ -1,0 +1,33 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private review-level data
+/data/*.csv
+
+# Reports containing full customer quotes
+/reports/tables/sentiment_mismatches.csv
+/reports/tables/top_positive_reviews.csv
+/reports/tables/top_negative_reviews.csv
+/reports/tables/theme_quote_examples.csv
+/reports/executive_summary.md
+
+# Power BI files containing imported customer data
+*.pbix
+*.pbit

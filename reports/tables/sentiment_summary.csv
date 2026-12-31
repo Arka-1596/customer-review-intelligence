@@ -1,0 +1,10 @@
+metric,value
+Total Reviews,50.0
+NLP Positive Reviews,15.0
+NLP Neutral Reviews,0.0
+NLP Negative Reviews,35.0
+Average Compound Score,-0.3391
+Rating-NLP Agreement Percentage,78.0
+Cohen Kappa,0.4022
+Matched Reviews,39.0
+Mismatched Reviews,11.0
